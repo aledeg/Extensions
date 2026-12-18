@@ -332,6 +332,17 @@
             "directory": "."
         },
         {
+            "name": "Plain Text Diff",
+            "author": "Alkarex",
+            "description": "Alternative diff algorithm, providing a git-like marking of the changes between successive versions of plain-text feeds.",
+            "version": "0.1",
+            "entrypoint": "PlainTextDiff",
+            "type": "user",
+            "url": "https://github.com/FreshRSS/Extensions",
+            "method": "git",
+            "directory": "xExtension-PlainTextDiff"
+        },
+        {
             "name": "Pocket Button",
             "author": "Christian Putzke",
             "description": "Add articles to Pocket with one simple button click or a keyboard shortcut.",
